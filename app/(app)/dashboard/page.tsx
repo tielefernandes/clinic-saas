@@ -1,10 +1,9 @@
 import MetricCard from "@/components/dashboard/MetricCard"
 import TodayAppointments from "@/components/dashboard/TodayAppointments"
 
-
-
 export default function Dashboard() {
   return (
+
     <div data-testid="dashboard-content">
 
       <h2 className="text-2xl font-bold">
@@ -14,9 +13,28 @@ export default function Dashboard() {
       <p className="text-zinc-500 mt-1">
         Você tem 18 consultas agendadas para hoje.
       </p>
-      
+
+      {/* Botões */}
+      <div className="flex gap-3">
+
+        <button
+          data-testid="btn-new-patient"
+          className="border px-4 py-2 rounded-lg text-sm bg-white hover:bg-zinc-50 transition"
+        >
+          + Novo Paciente
+        </button>
+
+        <button
+          data-testid="btn-new-appointment"
+          className="bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-emerald-700 transition"
+        >
+          + Nova Consulta
+        </button>
+
+      </div>
+
       {/* CARDS */}
-      <div className="grid grid-cols-4 gap-6">
+      <div className="grid grid-cols-4 gap-4">
         <MetricCard
           title="Consultas Hoje"
           value="18"

@@ -9,7 +9,7 @@ type Props = {
 export default function MetricCard({ title, value, change, icon, testId }: Props) {
     return (
         <div
-            className="bg-white p-6 rounded-2xl border shadow-sm flex flex-col gap-3"
+            className="bg-white p-6 rounded-2xl border border-zinc-200 shadow-sm hover:shadow-md transition"
             data-testid={testId}
         >
             <div className="flex justify-between items-start">

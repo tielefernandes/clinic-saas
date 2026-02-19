@@ -1,7 +1,7 @@
-export default function Home() {
+export default function Pacientes() {
   return (
     <div>
-      <h1>Clinic SaaS</h1>
+      <h1>Pacientes</h1>
     </div>
   )
 }
